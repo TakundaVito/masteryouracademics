@@ -1,0 +1,41 @@
+﻿Level,Subject,Monthly fee (USD),Basis
+Primary,English,25,Per subject per month
+Primary,Maths,25,Per subject per month
+Primary,Science,25,Per subject per month
+Primary,Computing,25,Per subject per month
+Primary,French,25,Per subject per month
+Primary,Conversational ChiShona,25,Per subject per month
+Primary,Conversational IsiNdebele,25,Per subject per month
+Lower Secondary,English,25,Per subject per month
+Lower Secondary,Maths,25,Per subject per month
+Lower Secondary,Science,25,Per subject per month
+Lower Secondary,History,25,Per subject per month
+Lower Secondary,Literature,25,Per subject per month
+Lower Secondary,Accounting,25,Per subject per month
+Lower Secondary,Business,25,Per subject per month
+Lower Secondary,Geography,25,Per subject per month
+Lower Secondary,Computer Science,25,Per subject per month
+Lower Secondary,Travel and Tourism,25,Per subject per month
+Lower Secondary,French,25,Per subject per month
+IGCSE,English,35,Per subject per month
+IGCSE,Maths,35,Per subject per month
+IGCSE,Combined Science,35,Per subject per month
+IGCSE,Physics,35,Per subject per month
+IGCSE,Biology,35,Per subject per month
+IGCSE,Chemistry,35,Per subject per month
+IGCSE,History,35,Per subject per month
+IGCSE,Literature,35,Per subject per month
+IGCSE,Accounting,35,Per subject per month
+IGCSE,Business,35,Per subject per month
+IGCSE,Geography,35,Per subject per month
+IGCSE,Computer Science,35,Per subject per month
+IGCSE,Travel and Tourism,35,Per subject per month
+IGCSE,French,35,Per subject per month
+A Level,Maths,55,Per subject per month
+A Level,Physics,55,Per subject per month
+A Level,Biology,55,Per subject per month
+A Level,Chemistry,55,Per subject per month
+A Level,Accounting,55,Per subject per month
+A Level,Business,55,Per subject per month
+A Level,Literature,55,Per subject per month
+A Level,History,55,Per subject per month

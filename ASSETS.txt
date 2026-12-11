@@ -1,9 +1,14 @@
-Hero assets generated with the built-in image_gen tool, then encoded as WebP for the website. These are illustrative scenes, not photographs of actual school learners.
+Real stock photography, downloaded 11 December 2026 and encoded as WebP for website performance.
 
-assets/hero-primary.webp
-Prompt: Photorealistic natural editorial photograph for a Zimbabwe online school website hero, wide landscape composition. Two Black Zimbabwean children aged 10 and 12 studying together at a laptop on a tidy wooden desk in a bright realistic middle-class Harare home, exercise books and pencils, light blue school shirts, natural window light, greenery outside, warm focused expressions, authentic skin texture, believable hands, candid premium education photography. No text, no logos, no watermark, no flyer, no graphic overlays. Frame faces and laptop centrally so mobile cropping works.
+assets/learning-at-home.webp
+Photographer: Marta Wave / Pexels
+Source: https://www.pexels.com/photo/6437831/
+Original: https://images.pexels.com/photos/6437831/pexels-photo-6437831.jpeg
 
-assets/hero-secondary.webp
-Prompt: Photorealistic natural editorial photograph for a Zimbabwe online school website hero, wide landscape composition. A Black Zimbabwean female tutor in her early 30s helping two Black Zimbabwean teenage learners, boy and girl aged 16 to 18, with mathematics at a laptop in a bright contemporary home study room in Harare. Exercise book with unobtrusive handwritten working, smart casual navy and light blue clothes, calm confidence, engaged authentic expressions, natural daylight, realistic skin texture and anatomy, premium candid education photography. No text, no branding, no watermark, no flyer or graphic overlays. Keep tutor, students and laptop centrally composed for mobile crop.
+assets/students-studying.webp
+Photographer: Keira Burton / Pexels
+Source: https://www.pexels.com/photo/6146984/
+Original: https://images.pexels.com/photos/6146984/pexels-photo-6146984.jpeg
 
-assets/logo.jpeg is the logo supplied by the user.
+Licence: https://www.pexels.com/license/
+These stock photographs do not depict identified school students or staff and do not imply endorsement. No AI-generated images are used by the site. School logo supplied by the user.
