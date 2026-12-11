@@ -19,3 +19,6 @@
 
 /* Full, uncropped school logo and 20% taller main navigation. */
 .school-header{min-height:77px}.school-header .school-brand img{width:128px;height:71px;object-fit:contain;mix-blend-mode:normal;opacity:1;filter:none}.school-brand{line-height:0}@media(max-width:649px){.school-header{min-height:72px}.school-header .school-brand img{width:114px;height:66px;object-fit:contain}}
+
+/* Prominent school identity with readable wordmark. */
+.school-header .school-brand img{width:180px;height:112px;object-fit:contain;opacity:1;filter:contrast(1.12);mix-blend-mode:normal}.school-header{min-height:116px}.school-header .school-brand{flex-shrink:0}.school-header .nav-centre{gap:16px}@media(max-width:649px){.school-header{min-height:94px}.school-header .school-brand img{width:146px;height:88px}.school-header{gap:8px}.school-header .button.small{width:94px;min-width:94px;padding-inline:12px}.school-header .nav-centre .utility-search{width:34px;min-width:34px}.school-header .nav-centre .utility-search button{width:34px;min-width:34px}}@media(max-width:359px){.school-header .school-brand img{width:124px;height:82px}.school-header .button.small{width:83px;min-width:83px}.school-header>div:last-child{gap:5px!important}}
