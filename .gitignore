@@ -1,0 +1,10 @@
+/_app/config.php
+/.mya-private/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+!.env.example
+*.zip
+*.log
