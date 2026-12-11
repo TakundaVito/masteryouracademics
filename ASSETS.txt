@@ -5,10 +5,17 @@ Photographer: Marta Wave / Pexels
 Source: https://www.pexels.com/photo/6437831/
 Original: https://images.pexels.com/photos/6437831/pexels-photo-6437831.jpeg
 
-assets/students-studying.webp
-Photographer: Keira Burton / Pexels
-Source: https://www.pexels.com/photo/6146984/
-Original: https://images.pexels.com/photos/6146984/pexels-photo-6146984.jpeg
+assets/high-school.webp
+Photographer: Antoni Shkraba / Pexels
+Source: https://www.pexels.com/photo/5306436/
+
+assets/early-learning.webp
+Photographer: RDNE Stock project / Pexels
+Source: https://www.pexels.com/photo/8363783/
 
 Licence: https://www.pexels.com/license/
 These stock photographs do not depict identified school students or staff and do not imply endorsement. No AI-generated images are used by the site. School logo supplied by the user.
+
+assets/headphones-learning.webp
+Photographer: Gustavo Fring / Pexels
+Source: https://www.pexels.com/photo/5621943/
